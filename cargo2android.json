@@ -9,7 +9,6 @@
       "device": true,
       "alloc": true,
       "no-host": true,
-      "dependency_suffix": "_nostd",
       "force-rlib": true,
       "suffix": "_nostd",
       "no-std": true,
